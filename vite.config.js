@@ -7,7 +7,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/foodpoint1/',
+  base: process.env.GITHUB_ACTIONS ? '/foodpoint1/' : '/',
   plugins: [react()],
   resolve: {
     alias: {
